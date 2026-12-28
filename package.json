@@ -19,7 +19,7 @@
     "@aws-sdk/client-ses": "^3.645.0",
     "@aws-sdk/client-sns": "^3.645.0",
     "@aws-sdk/lib-dynamodb": "^3.648.0",
-    "joi": "^17.13.3",
+    "joi": "^17.13.9",
     "uuid": "^10.0.0"
   }
 }
